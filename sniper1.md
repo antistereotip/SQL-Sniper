@@ -4,15 +4,15 @@
 **KRIVIČNA PRIJAVA**
 
 **Podnosilac prijave:**  
-Ime i prezime: Marija Živanović
-Adresa: Kneza Miloša 79 Selevac
-Kontakt telefon: +381 61 5491278
-E-mail: majaziwka95@gmail.com
+#### Ime i prezime: Marija Živanović
+#### Adresa: Kneza Miloša 79 Selevac
+#### Kontakt telefon: +381 61 5491278
+#### E-mail: majaziwka95@gmail.com
 
 **Oštećena:**  
-Ime i prezime: Marija Živanović  
-Adresa: Kneza Miloša 79
-Kontakt: +381 61 5491278
+#### Ime i prezime: Marija Živanović  
+#### Adresa: Kneza Miloša 79
+#### Kontakt: +381 61 5491278
 
 **Protiv:**  
 Za sada nepoznatog lica ili više nepoznatih lica, kao i drugih lica za koja se tokom postupka utvrdi da su učestvovala u pribavljanju, postavljanju, objavljivanju ili distribuciji predmetnog materijala.
